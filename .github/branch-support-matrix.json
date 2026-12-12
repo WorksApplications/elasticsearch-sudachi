@@ -6,7 +6,15 @@
       "upload_spi": true,
       "versions": [
         {
-          "engine_version": "es:9.4.1",
+          "engine_version": "es:9.6.0",
+          "java_version": "21"
+        },
+        {
+          "engine_version": "es:9.5.7",
+          "java_version": "21"
+        },
+        {
+          "engine_version": "es:9.4.10",
           "java_version": "21"
         },
         {
